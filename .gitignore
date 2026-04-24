@@ -1,0 +1,24 @@
+# Ignore Python environments and cache
+venv/
+env/
+__pycache__/
+*.pyc
+.Python
+
+# Ignore Node.js modules
+node_modules/
+package-lock.json
+
+# Ignore environment variables and secrets
+.env
+*.env
+.env.local
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
